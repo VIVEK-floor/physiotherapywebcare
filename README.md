@@ -1,16 +1,94 @@
-# React + Vite
+# Physiotherapy Web Care
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive web application designed to provide physiotherapy-related information and services through a user-friendly interface.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[View Live Website](https://physiotherapywebcaree.netlify.app/)
 
-## React Compiler
+## Project Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Physiotherapy Web Care is a web-based application focused on making physiotherapy services and information accessible through an easy-to-use and responsive website.
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Responsive website design
+- User-friendly navigation
+- Physiotherapy services information
+- Modern and clean user interface
+- Mobile-friendly layout
+
+## Tech Stack
+
+- **Frontend:** React.js
+- **Build Tool:** Vite
+- **Programming Language:** JavaScript
+- **Markup:** HTML5
+- **Styling:** CSS3
+
+## Getting Started
+
+Follow these instructions to run the project locally.
+
+### Prerequisites
+
+Make sure you have installed:
+
+- Node.js
+- npm
+
+### Installation
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/VIVEK-floor/physiotherapywebcare.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd physiotherapywebcare
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal to view the application.
+
+## Production Build
+
+To create an optimized production build, run:
+
+```bash
+npm run build
+```
+
+The production files will be generated in the `dist` directory.
+
+## Deployment
+
+The application is deployed using Netlify.
+
+**Live Website:** https://physiotherapywebcaree.netlify.app/
+
+## Source Code
+
+**GitHub Repository:** https://github.com/VIVEK-floor/physiotherapywebcare
+
+## Author
+
+**Vivek Kumar Sharma**
+
+## License
+
+This project is developed for educational and portfolio purposes.
